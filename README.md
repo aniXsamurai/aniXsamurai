@@ -1,57 +1,74 @@
-# 👋 Hey there, I'm Aniruddha Garai (Ani)
+<!-- Profile README — aniXsamurai -->
 
-🎓 MCA Student (2025–2027) | Alliance University, Bangalore  
-💻 Passionate about Machine Learning, Web Development, and Data Science  
-🌱 Currently learning how to build full-stack and AI-powered applications  
-🎧 Love calm English songs like *Perfect*, *Until I Found You*, and *The Pool*  
-🧠 Believer in continuous learning & practical experimentation  
+<div align="center">
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=120&section=header&text=&fontSize=0" width="100%"/>
 
-## 🧩 About Me
-- 🔭 Exploring various projects in ML and Web Development  
-- 🌍 Building small experiments and learning from real datasets  
-- ⚡ Currently interested in AI, APIs, and automation  
-- 🎯 Goal: To build clean, intelligent, and emotion-driven digital experiences  
+</div>
 
 ---
 
-## 🛠️ Tech Stack
-
-**Languages:**  
-Python | C | Java | JavaScript  
-
-**Frameworks & Tools:**  
-Streamlit | React | VS Code | Linux  
-
-**Data & ML:**  
-NumPy | Pandas | Matplotlib | Seaborn 
-
-**Other Interests:**  
-UI/UX | Data Visualization | Data science | Machine learning (ML) | AI
+```
+aniruddha garai · ani
+mca student · alliance university · bangalore
+open to generative ai engineering roles
+```
 
 ---
 
-## 📊 GitHub Stats
+### who i am
 
-![Aniruddha's GitHub stats](https://github-readme-stats.vercel.app/api?username=aniXsamurai&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aniXsamurai&layout=compact&theme=tokyonight)
+mca student (2025–2027) specialising in generative AI — building at the intersection of language models, clean interfaces, and real datasets. i care about things that are well-made: code that's readable, models that are honest, and UIs that feel considered.
 
----
-
-## 🏆 Achievements & Badges
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=aniXsamurai&theme=onedark&margin-w=10&margin-h=10)  
-![Profile Views](https://komarev.com/ghpvc/?username=aniXsamurai&color=blue)
+currently working on: local LLM tooling with Ollama, ML pipelines, and full-stack AI apps.
 
 ---
 
-## 🔗 Connect With Me
+### tech stack
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40aniXsamurai-pink?logo=instagram)](https://www.instagram.com/)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aniruddha%20Garai-blue?logo=linkedin)](https://www.linkedin.com/)  
-[![Gmail](https://img.shields.io/badge/Email-aniruddhagarai03%40gmail.com-red?logo=gmail)](mailto:aniruddhagarai03@gmail.com)
+| | |
+|---|---|
+| **languages** | Python · JavaScript · Java · C |
+| **frameworks** | Streamlit · React · Linux |
+| **data & ml** | NumPy · Pandas · Matplotlib · Seaborn |
+| **ai / gen ai** | Ollama · LLMs · RAG · RNN / LSTM |
 
 ---
 
-⭐ *“Learn deeply, build patiently, and express through creation.”*
+### github
+
+<div align="center">
+
+![stats](https://github-readme-stats.vercel.app/api?username=aniXsamurai&show_icons=true&theme=graywhite&hide_border=true&bg_color=fafafa&title_color=0d0d0d&text_color=888888&icon_color=4f46e5)
+&nbsp;&nbsp;
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aniXsamurai&layout=compact&theme=graywhite&hide_border=true&bg_color=fafafa&title_color=0d0d0d&text_color=888888)
+
+</div>
+
+---
+
+### on repeat 🎵
+
+*Perfect · Until I Found You · The Pool*
+
+---
+
+### connect
+
+[![gmail](https://img.shields.io/badge/gmail-aniruddhagarai03%40gmail.com-0d0d0d?style=flat-square&logo=gmail&logoColor=white&labelColor=4f46e5)](mailto:aniruddhagarai03@gmail.com)
+&nbsp;
+[![linkedin](https://img.shields.io/badge/linkedin-aniruddha%20garai-0d0d0d?style=flat-square&logo=linkedin&logoColor=white&labelColor=4f46e5)](https://www.linkedin.com/)
+&nbsp;
+[![instagram](https://img.shields.io/badge/instagram-%40aniXsamurai-0d0d0d?style=flat-square&logo=instagram&logoColor=white&labelColor=4f46e5)](https://www.instagram.com/)
+&nbsp;
+[![github](https://img.shields.io/badge/github-aniXsamurai-0d0d0d?style=flat-square&logo=github&logoColor=white&labelColor=4f46e5)](https://github.com/aniXsamurai)
+
+---
+
+<div align="center">
+<sub><i>"Learn deeply, build patiently, and express through creation."</i></sub>
+</div>
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=80&section=footer" width="100%"/>
+</div>
