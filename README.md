@@ -82,11 +82,11 @@
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/aniruddha-garai">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="YOUR_INSTAGRAM">
+<a href="https://www.instagram.com/abstract_d0t/">
 <img src="https://skillicons.dev/icons?i=instagram"/>
 </a>
 
