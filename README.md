@@ -1,74 +1,150 @@
-<!-- Profile README — aniXsamurai -->
+<!-- Profile README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=120&section=header&text=&fontSize=0" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=4F46E5&height=180&section=header&text=Aniruddha%20Garai&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+
+# Hi 👋 I'm Aniruddha Garai
+
+### 🎓 MCA Student | 🤖 Generative AI Enthusiast | 💻 Full Stack AI Developer
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&pause=1000&color=4F46E5&center=true&vCenter=true&width=650&lines=Generative+AI+Engineer;Building+LLM+Applications;Python+Developer;Machine+Learning+Enthusiast;Open+Source+Learner"/>
 
 </div>
 
 ---
 
-```
-aniruddha garai · ani
-mca student · alliance university · bangalore
-open to generative ai engineering roles
-```
+## 👨‍💻 About Me
+
+- 🎓 MCA (2025–2027), Alliance University, Bangalore
+- 🤖 Specializing in **Generative AI**
+- 💡 Interested in **LLMs, RAG, Local AI, Machine Learning & Full Stack AI**
+- 🌱 Currently learning **LangChain, Ollama, Agentic AI & ML Pipelines**
+- 🚀 Building AI applications with modern UI
 
 ---
 
-### who i am
+# 🛠 Tech Stack
 
-mca student (2025–2027) specialising in generative AI — building at the intersection of language models, clean interfaces, and real datasets. i care about things that are well-made: code that's readable, models that are honest, and UIs that feel considered.
+### Languages
 
-currently working on: local LLM tooling with Ollama, ML pipelines, and full-stack AI apps.
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,js,c" />
+</p>
+
+### Frameworks & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,streamlit,linux,vscode,git,github" />
+</p>
+
+### AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-4F46E5?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-111827?style=for-the-badge"/>
+</p>
+
+### Data Science
+
+<p>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib" />
+<img src="https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge"/>
+</p>
 
 ---
 
-### tech stack
-
-| | |
-|---|---|
-| **languages** | Python · JavaScript · Java · C |
-| **frameworks** | Streamlit · React · Linux |
-| **data & ml** | NumPy · Pandas · Matplotlib · Seaborn |
-| **ai / gen ai** | Ollama · LLMs · RAG · RNN / LSTM |
-
----
-
-### github
+# 📊 GitHub Stats
 
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=aniXsamurai&show_icons=true&theme=graywhite&hide_border=true&bg_color=fafafa&title_color=0d0d0d&text_color=888888&icon_color=4f46e5)
-&nbsp;&nbsp;
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aniXsamurai&layout=compact&theme=graywhite&hide_border=true&bg_color=fafafa&title_color=0d0d0d&text_color=888888)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=aniXsamurai&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aniXsamurai&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-### on repeat 🎵
-
-*Perfect · Until I Found You · The Pool*
-
----
-
-### connect
-
-[![gmail](https://img.shields.io/badge/gmail-aniruddhagarai03%40gmail.com-0d0d0d?style=flat-square&logo=gmail&logoColor=white&labelColor=4f46e5)](mailto:aniruddhagarai03@gmail.com)
-&nbsp;
-[![linkedin](https://img.shields.io/badge/linkedin-aniruddha%20garai-0d0d0d?style=flat-square&logo=linkedin&logoColor=white&labelColor=4f46e5)](https://www.linkedin.com/)
-&nbsp;
-[![instagram](https://img.shields.io/badge/instagram-%40aniXsamurai-0d0d0d?style=flat-square&logo=instagram&logoColor=white&labelColor=4f46e5)](https://www.instagram.com/)
-&nbsp;
-[![github](https://img.shields.io/badge/github-aniXsamurai-0d0d0d?style=flat-square&logo=github&logoColor=white&labelColor=4f46e5)](https://github.com/aniXsamurai)
-
----
+# 🔥 GitHub Streak
 
 <div align="center">
-<sub><i>"Learn deeply, build patiently, and express through creation."</i></sub>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=aniXsamurai&theme=tokyonight&hide_border=true"/>
+
 </div>
 
+---
+
+# 🏆 GitHub Trophies
+
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=80&section=footer" width="100%"/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=aniXsamurai&theme=tokyonight&no-frame=true&margin-w=15&row=1"/>
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aniXsamurai&theme=tokyo-night&hide_border=true"/>
+
+</div>
+
+---
+
+# 🚀 Current Focus
+
+- 🦙 Local LLMs using Ollama
+- 🔗 Retrieval-Augmented Generation (RAG)
+- 🤖 AI Chatbots
+- 📊 Machine Learning Pipelines
+- 🌐 Full Stack AI Applications
+
+---
+
+# 🎵 On Repeat
+
+> 🎧 Perfect • Until I Found You • The Pool
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="mailto:aniruddhagarai03@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+<a href="https://github.com/aniXsamurai">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://www.instagram.com/">
+<img src="https://skillicons.dev/icons?i=instagram"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=aniXsamurai&style=for-the-badge&color=4F46E5)
+
+### ✨ *"Learn deeply, build patiently, and express through creation."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=4F46E5&height=120&section=footer"/>
+
 </div>
